@@ -1,0 +1,2745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>You've Got This, Shriti! 🍀</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='%2355B878'%3E%3Cpath d='M50 50 C42 38,32 32,36 21 C39 13,47 16,50 24 C53 16,61 13,64 21 C68 32,58 38,50 50Z' transform='rotate(-45 50 50)'/%3E%3Cpath d='M50 50 C42 38,32 32,36 21 C39 13,47 16,50 24 C53 16,61 13,64 21 C68 32,58 38,50 50Z' transform='rotate(45 50 50)'/%3E%3Cpath d='M50 50 C42 38,32 32,36 21 C39 13,47 16,50 24 C53 16,61 13,64 21 C68 32,58 38,50 50Z' transform='rotate(135 50 50)'/%3E%3Cpath d='M50 50 C42 38,32 32,36 21 C39 13,47 16,50 24 C53 16,61 13,64 21 C68 32,58 38,50 50Z' transform='rotate(-135 50 50)'/%3E%3C/g%3E%3Cpath d='M50 52 Q52 72 44 88' stroke='%233D9C60' stroke-width='6' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #fffdf7;
+      --bg-soft: #fdf6f9;
+      --lavender-50: #f6f1ff;
+      --lavender-100: #ebe0fe;
+      --lavender-200: #d8c4fb;
+      --lavender-400: #b392ec;
+      --lavender-600: #8058c4;
+      --pink-50: #fff2f6;
+      --pink-100: #ffe1ea;
+      --pink-300: #f6adc2;
+      --pink-500: #e57397;
+      --green-50: #eefbf2;
+      --green-100: #d8f4e1;
+      --green-300: #93dca9;
+      --green-500: #52b776;
+      --green-600: #38965a;
+      --butter-100: #fff5d6;
+      --butter-300: #ffe094;
+      --ink: #3c2d46;
+      --ink-soft: #6e5c7b;
+      --ink-muted: #9382a0;
+      --shadow-card: 0 18px 42px -14px rgba(124, 90, 166, 0.2), 0 4px 12px rgba(124, 90, 166, 0.08);
+      --shadow-soft: 0 10px 25px -8px rgba(124, 90, 166, 0.16);
+      --font-display: 'Fredoka', 'Nunito', system-ui, -apple-system, sans-serif;
+      --font-body: 'Nunito', system-ui, -apple-system, sans-serif;
+      --font-hand: 'Caveat', 'Patrick Hand', cursive;
+      --font-note: 'Patrick Hand', 'Caveat', cursive;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      font-family: var(--font-body);
+      color: var(--ink);
+      background-color: var(--bg-cream);
+      background-image:
+        radial-gradient(circle at 1px 1px, rgba(179, 146, 236, 0.16) 1.2px, transparent 0);
+      background-size: 26px 26px;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Soft Watercolor Blobs & Ambient Background */
+    .bg-orbs {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(60px);
+      opacity: 0.55;
+      will-change: transform;
+    }
+
+    .orb-1 {
+      width: min(72vw, 440px);
+      height: min(72vw, 440px);
+      background: radial-gradient(circle, var(--lavender-200), transparent 70%);
+      top: -10%;
+      left: -12%;
+      animation: orbDrift1 16s ease-in-out infinite alternate;
+    }
+
+    .orb-2 {
+      width: min(68vw, 400px);
+      height: min(68vw, 400px);
+      background: radial-gradient(circle, var(--pink-100), transparent 70%);
+      top: 32%;
+      right: -14%;
+      animation: orbDrift2 19s ease-in-out infinite alternate;
+    }
+
+    .orb-3 {
+      width: min(75vw, 460px);
+      height: min(75vw, 460px);
+      background: radial-gradient(circle, var(--green-100), transparent 70%);
+      bottom: -14%;
+      left: 12%;
+      animation: orbDrift3 21s ease-in-out infinite alternate;
+    }
+
+    @keyframes orbDrift1 {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(40px, 35px) scale(1.08); }
+    }
+
+    @keyframes orbDrift2 {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(-35px, 45px) scale(1.1); }
+    }
+
+    @keyframes orbDrift3 {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(30px, -40px) scale(1.06); }
+    }
+
+    .ambient-sky {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .ambient-item {
+      position: absolute;
+      opacity: 0;
+      animation: ambientFloat var(--dur, 12s) linear infinite;
+      animation-delay: var(--delay, 0s);
+      will-change: transform, opacity;
+    }
+
+    @keyframes ambientFloat {
+      0% {
+        transform: translateY(105dvh) translateX(0) rotate(0deg) scale(0.8);
+        opacity: 0;
+      }
+      12% {
+        opacity: var(--max-op, 0.55);
+      }
+      50% {
+        transform: translateY(50dvh) translateX(var(--sway, 20px)) rotate(180deg) scale(1);
+      }
+      88% {
+        opacity: var(--max-op, 0.55);
+      }
+      100% {
+        transform: translateY(-15dvh) translateX(calc(var(--sway, 20px) * -0.7)) rotate(360deg) scale(0.85);
+        opacity: 0;
+      }
+    }
+
+    #confettiCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 999;
+    }
+
+    .burst-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 950;
+      overflow: hidden;
+    }
+
+    .burst-particle {
+      position: fixed;
+      pointer-events: none;
+      will-change: transform, opacity;
+      animation: particleBurst var(--dur, 1.3s) cubic-bezier(0.22, 0.85, 0.35, 1) forwards;
+    }
+
+    @keyframes particleBurst {
+      0% {
+        transform: translate(-50%, -50%) scale(0.3) rotate(0deg);
+        opacity: 1;
+      }
+      25% {
+        opacity: 1;
+      }
+      100% {
+        transform: translate(calc(-50% + var(--tx, 0px)), calc(-50% + var(--ty, -120px))) scale(var(--sc, 1)) rotate(var(--rot, 180deg));
+        opacity: 0;
+      }
+    }
+
+    /* Buttons */
+    .btn-cute {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 48px;
+      padding: 13px 26px;
+      border: 2px solid rgba(255, 255, 255, 0.85);
+      border-radius: 999px;
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      color: var(--ink);
+      cursor: pointer;
+      touch-action: manipulation;
+      transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.18s ease, filter 0.18s ease;
+      user-select: none;
+      outline-offset: 4px;
+    }
+
+    .btn-cute:hover {
+      transform: translateY(-2px) scale(1.02);
+    }
+
+    .btn-cute:active {
+      transform: translateY(3px) scale(0.97);
+    }
+
+    .btn-lavender {
+      background: linear-gradient(135deg, #eadcfc 0%, #f8d4e3 100%);
+      box-shadow: 0 6px 0 #c5acef, 0 12px 24px -6px rgba(151, 114, 214, 0.35);
+    }
+
+    .btn-lavender:active {
+      box-shadow: 0 2px 0 #c5acef, 0 6px 12px -4px rgba(151, 114, 214, 0.25);
+    }
+
+    .btn-mint {
+      background: linear-gradient(135deg, #d7f5e1 0%, #e7dcfe 100%);
+      box-shadow: 0 6px 0 #82cf9c, 0 12px 24px -6px rgba(82, 183, 118, 0.3);
+    }
+
+    .btn-mint:active {
+      box-shadow: 0 2px 0 #82cf9c, 0 6px 12px -4px rgba(82, 183, 118, 0.22);
+    }
+
+    .btn-pink {
+      background: linear-gradient(135deg, #ffe0eb 0%, #ede0ff 100%);
+      box-shadow: 0 6px 0 #e59ab4, 0 12px 24px -6px rgba(229, 115, 151, 0.32);
+    }
+
+    .btn-pink:active {
+      box-shadow: 0 2px 0 #e59ab4, 0 6px 12px -4px rgba(229, 115, 151, 0.22);
+    }
+
+    /* ========================================
+       SECTION 1: ENVELOPE SURPRISE STAGE
+       ======================================== */
+    .stage-envelope {
+      position: relative;
+      z-index: 5;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 20px;
+      text-align: center;
+      transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .stage-envelope.is-exiting {
+      opacity: 0;
+      transform: translateY(-28px) scale(0.96);
+      pointer-events: none;
+    }
+
+    .stage-envelope[hidden] {
+      display: none;
+    }
+
+    .intro-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 16px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid var(--lavender-200);
+      font-family: var(--font-note);
+      font-size: 1.05rem;
+      color: var(--lavender-600);
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 16px;
+      animation: softBob 3.4s ease-in-out infinite;
+    }
+
+    .intro-prompt {
+      font-family: var(--font-hand);
+      font-size: clamp(1.75rem, 5.2vw, 2.45rem);
+      font-weight: 700;
+      color: var(--ink);
+      margin: 0 0 32px;
+      line-height: 1.2;
+      max-width: 460px;
+    }
+
+    .envelope-arena {
+      position: relative;
+      width: min(86vw, 330px);
+      height: 225px;
+      margin: 12px auto 34px;
+      perspective: 1100px;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .envelope-float {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      animation: envelopeHover 3.6s ease-in-out infinite;
+      transition: transform 0.3s ease;
+    }
+
+    .envelope-arena:hover .envelope-float {
+      transform: translateY(-6px) scale(1.02);
+    }
+
+    .envelope-arena.is-opening .envelope-float {
+      animation: none;
+      transform: translateY(14px) scale(1.03);
+    }
+
+    @keyframes envelopeHover {
+      0%, 100% { transform: translateY(0px) rotate(-0.8deg); }
+      50% { transform: translateY(-10px) rotate(0.8deg); }
+    }
+
+    .envelope-shadow {
+      position: absolute;
+      bottom: -24px;
+      left: 50%;
+      width: 78%;
+      height: 20px;
+      transform: translateX(-50%);
+      background: radial-gradient(ellipse, rgba(133, 98, 173, 0.24), transparent 70%);
+      border-radius: 50%;
+      animation: shadowPulse 3.6s ease-in-out infinite;
+    }
+
+    @keyframes shadowPulse {
+      0%, 100% { transform: translateX(-50%) scale(1); opacity: 0.9; }
+      50% { transform: translateX(-50%) scale(0.86); opacity: 0.55; }
+    }
+
+    .envelope-back {
+      position: absolute;
+      inset: 0;
+      border-radius: 18px;
+      background: linear-gradient(160deg, #fffdf9 0%, #faeff7 100%);
+      border: 2.5px solid #e6d5f5;
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    /* Inner cute scalloped lining visible when flap opens */
+    .envelope-lining {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 55%;
+      background:
+        radial-gradient(circle at 12px 12px, rgba(255, 255, 255, 0.45) 3px, transparent 3.5px),
+        linear-gradient(135deg, #efe2ff 0%, #ffdce9 100%);
+      background-size: 24px 24px, 100% 100%;
+    }
+
+    /* Inner Letter Card peeking out */
+    .envelope-letter {
+      position: absolute;
+      left: 8%;
+      right: 8%;
+      bottom: 12px;
+      height: 82%;
+      background: #fffef9;
+      border: 2px solid #ecdff9;
+      border-radius: 14px;
+      padding: 16px 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 6px;
+      box-shadow: 0 6px 16px rgba(108, 79, 145, 0.12);
+      z-index: 2;
+      transform: translateY(0) scale(0.96);
+      transition: transform 0.85s cubic-bezier(0.34, 1.4, 0.64, 1) 0.28s;
+    }
+
+    .envelope-arena.is-opening .envelope-letter {
+      transform: translateY(-92px) rotate(-2deg) scale(1.03);
+    }
+
+    .letter-mini-tag {
+      font-family: var(--font-hand);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--lavender-600);
+    }
+
+    .letter-mini-sub {
+      font-family: var(--font-note);
+      font-size: 1.02rem;
+      color: var(--ink-soft);
+    }
+
+    /* Front Pocket Flaps */
+    .envelope-pocket {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      border-radius: 18px;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .envelope-pocket svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Top Flap */
+    .envelope-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 58%;
+      z-index: 4;
+      transform-origin: top center;
+      transform-style: preserve-3d;
+      transition: transform 0.65s cubic-bezier(0.4, 0, 0.2, 1), z-index 0s linear 0.26s;
+      pointer-events: none;
+    }
+
+    .envelope-arena.is-opening .envelope-flap {
+      transform: rotateX(-178deg);
+      z-index: 1;
+    }
+
+    .flap-face {
+      position: absolute;
+      inset: 0;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+    }
+
+    .flap-face-back {
+      transform: rotateX(180deg);
+    }
+
+    /* Cute Postage Stamp & Address on Envelope Front */
+    .envelope-front-details {
+      position: absolute;
+      inset: 0;
+      z-index: 5;
+      pointer-events: none;
+    }
+
+    .postage-stamp {
+      position: absolute;
+      bottom: 16px;
+      right: 16px;
+      width: 48px;
+      height: 54px;
+      background: #fff;
+      border: 2px dashed var(--pink-300);
+      border-radius: 7px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      transform: rotate(-6deg);
+      box-shadow: 0 3px 8px rgba(130, 95, 160, 0.14);
+      transition: opacity 0.25s ease;
+    }
+
+    .postage-stamp span {
+      font-family: var(--font-display);
+      font-size: 0.52rem;
+      letter-spacing: 0.05em;
+      color: var(--pink-500);
+      font-weight: 700;
+    }
+
+    .envelope-address {
+      position: absolute;
+      bottom: 18px;
+      left: 20px;
+      text-align: left;
+      font-family: var(--font-hand);
+      line-height: 1.05;
+      color: var(--ink);
+    }
+
+    .envelope-address .to-line {
+      font-size: 1.38rem;
+      font-weight: 700;
+    }
+
+    .envelope-address .from-line {
+      font-size: 1.05rem;
+      color: var(--ink-soft);
+    }
+
+    .wax-seal {
+      position: absolute;
+      top: 52%;
+      left: 50%;
+      width: 58px;
+      height: 58px;
+      transform: translate(-50%, -50%);
+      z-index: 6;
+      border-radius: 50%;
+      background: radial-gradient(circle at 32% 30%, #b5efc7 0%, #6ac88b 58%, #47a368 100%);
+      box-shadow:
+        0 6px 14px rgba(56, 150, 90, 0.36),
+        inset 0 2px 5px rgba(255, 255, 255, 0.65),
+        inset 0 -3px 6px rgba(38, 117, 67, 0.35);
+      border: 3px solid rgba(255, 255, 255, 0.72);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.32s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.25s ease;
+    }
+
+    .envelope-arena:hover .wax-seal {
+      transform: translate(-50%, -50%) scale(1.1) rotate(-6deg);
+    }
+
+    .envelope-arena.is-opening .wax-seal {
+      transform: translate(-50%, -50%) scale(1.45) rotate(18deg);
+      opacity: 0;
+    }
+
+    /* Orbiting decorative icons around the envelope */
+    .env-sparkle {
+      position: absolute;
+      pointer-events: none;
+      animation: twinkleBob 2.8s ease-in-out infinite;
+    }
+
+    .env-sparkle.s1 { top: -18px; left: -14px; animation-delay: 0s; }
+    .env-sparkle.s2 { top: -14px; right: -16px; animation-delay: 0.7s; }
+    .env-sparkle.s3 { bottom: 16px; left: -24px; animation-delay: 1.3s; }
+    .env-sparkle.s4 { bottom: -12px; right: -18px; animation-delay: 0.4s; }
+
+    @keyframes twinkleBob {
+      0%, 100% { transform: translateY(0) scale(0.92) rotate(-6deg); opacity: 0.85; }
+      50% { transform: translateY(-7px) scale(1.14) rotate(8deg); opacity: 1; }
+    }
+
+    @keyframes softBob {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+
+    .tap-hint {
+      margin-top: 12px;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    /* ========================================
+       MAIN JOURNEY (SECTIONS 2 TO 5)
+       ======================================== */
+    .main-journey {
+      position: relative;
+      z-index: 4;
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 18px 18px 80px;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.65s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .main-journey.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .main-journey[hidden] {
+      display: none;
+    }
+
+    /* Compact Header Bar */
+    .mini-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 16px;
+      margin-bottom: 18px;
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(10px);
+      border: 1.5px solid rgba(216, 196, 251, 0.7);
+      border-radius: 999px;
+      box-shadow: 0 6px 20px -8px rgba(124, 90, 166, 0.16);
+    }
+
+    .topbar-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 0.96rem;
+      color: var(--ink);
+    }
+
+    .btn-replay-mini {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1.5px solid var(--lavender-200);
+      background: var(--lavender-50);
+      color: var(--lavender-600);
+      font-family: var(--font-body);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      touch-action: manipulation;
+      transition: transform 0.18s ease, background 0.18s ease;
+    }
+
+    .btn-replay-mini:hover {
+      background: var(--lavender-100);
+      transform: scale(1.04);
+    }
+
+    /* Section Containers & Reveal Animation */
+    .section-block {
+      position: relative;
+      padding: 36px 0 28px;
+    }
+
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(30px) scale(0.98);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-on-scroll.in-view {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .section-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin: 12px auto 6px;
+      opacity: 0.75;
+    }
+
+    .section-divider .line {
+      height: 2px;
+      width: 56px;
+      border-radius: 99px;
+      background: linear-gradient(90deg, transparent, var(--lavender-200), transparent);
+    }
+
+    .section-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.88);
+      border: 1.5px solid var(--lavender-200);
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--lavender-600);
+      box-shadow: 0 4px 12px rgba(124, 90, 166, 0.1);
+    }
+
+    /* ========================================
+       SECTION 2: SENDING YOU GOOD LUCK
+       ======================================== */
+    .luck-section {
+      text-align: center;
+      padding-top: 20px;
+    }
+
+    .luck-constellation {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+      margin-top: 18px;
+    }
+
+    .notes-cluster {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px 16px;
+      width: 100%;
+    }
+
+    .sticky-note {
+      position: relative;
+      padding: 15px 18px 13px;
+      border-radius: 16px 18px 16px 14px;
+      border: 2px solid rgba(255, 255, 255, 0.9);
+      box-shadow: 0 10px 22px -10px rgba(96, 68, 130, 0.24), 0 3px 6px rgba(96, 68, 130, 0.06);
+      font-family: var(--font-hand);
+      font-size: clamp(1.28rem, 4.2vw, 1.52rem);
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.15;
+      cursor: pointer;
+      user-select: none;
+      touch-action: manipulation;
+      opacity: 0;
+      transform: translateY(22px) scale(0.7) rotate(calc(var(--tilt, 0deg) * 2));
+      transition:
+        opacity 0.55s ease,
+        transform 0.65s cubic-bezier(0.34, 1.56, 0.64, 1),
+        box-shadow 0.2s ease;
+      transition-delay: var(--delay, 0s);
+    }
+
+    .luck-section.in-view .sticky-note {
+      opacity: 1;
+      transform: translateY(0) scale(1) rotate(var(--tilt, 0deg));
+    }
+
+    .sticky-note:hover {
+      transform: translateY(-4px) scale(1.05) rotate(0deg) !important;
+      box-shadow: 0 16px 28px -10px rgba(96, 68, 130, 0.3);
+      z-index: 4;
+    }
+
+    .sticky-note.is-boing {
+      animation: noteBoing 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    @keyframes noteBoing {
+      0% { transform: scale(1) rotate(var(--tilt, 0deg)); }
+      35% { transform: scale(1.13) rotate(calc(var(--tilt, 0deg) * -1.4)); }
+      70% { transform: scale(0.95) rotate(calc(var(--tilt, 0deg) * 0.7)); }
+      100% { transform: scale(1) rotate(var(--tilt, 0deg)); }
+    }
+
+    /* Washi tape on sticky notes */
+    .sticky-note::before {
+      content: '';
+      position: absolute;
+      top: -8px;
+      left: 50%;
+      width: 46px;
+      height: 15px;
+      transform: translateX(-50%) rotate(var(--tape-rot, -2deg));
+      background: rgba(255, 255, 255, 0.68);
+      border: 1px solid rgba(201, 182, 240, 0.5);
+      border-radius: 3px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    }
+
+    .note-lavender { background: linear-gradient(155deg, #f3e9ff, #e8d8ff); }
+    .note-butter { background: linear-gradient(155deg, #fff8de, #ffedc2); }
+    .note-mint { background: linear-gradient(155deg, #e7faee, #d3f3df); }
+    .note-pink { background: linear-gradient(155deg, #ffeaf0, #ffd8e4); }
+    .note-peach { background: linear-gradient(155deg, #fff0e6, #ffe0d6); }
+
+    .note-doodle {
+      display: inline-block;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+
+    /* Big Animated Heading */
+    .hero-heading-box {
+      position: relative;
+      padding: 20px 18px 24px;
+      margin: 4px auto;
+      max-width: 680px;
+    }
+
+    .hero-luck-title {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(2.15rem, 7.6vw, 3.85rem);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: 0.01em;
+      color: var(--ink);
+    }
+
+    .hero-word {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(28px) scale(0.75) rotate(-5deg);
+      transition:
+        opacity 0.5s ease,
+        transform 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);
+      transition-delay: var(--wdelay, 0s);
+    }
+
+    .luck-section.in-view .hero-word {
+      opacity: 1;
+      transform: translateY(0) scale(1) rotate(0deg);
+    }
+
+    .shriti-highlight {
+      position: relative;
+      display: inline-block;
+      color: var(--lavender-600);
+      padding: 0 4px;
+    }
+
+    .title-underline-svg {
+      position: absolute;
+      left: 2%;
+      right: 2%;
+      bottom: -8px;
+      width: 96%;
+      height: 16px;
+      overflow: visible;
+    }
+
+    .title-underline-path {
+      stroke-dasharray: 280;
+      stroke-dashoffset: 280;
+      transition: stroke-dashoffset 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.55s;
+    }
+
+    .luck-section.in-view .title-underline-path {
+      stroke-dashoffset: 0;
+    }
+
+    .hero-clover-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+      border: none;
+      padding: 0;
+      margin-left: 4px;
+      vertical-align: middle;
+      cursor: pointer;
+      touch-action: manipulation;
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .hero-clover-btn svg {
+      width: clamp(38px, 8vw, 54px);
+      height: clamp(38px, 8vw, 54px);
+      animation: cloverSway 3.4s ease-in-out infinite;
+      filter: drop-shadow(0 4px 8px rgba(82, 183, 118, 0.28));
+    }
+
+    .hero-clover-btn:hover {
+      transform: scale(1.18) rotate(14deg);
+    }
+
+    @keyframes cloverSway {
+      0%, 100% { transform: rotate(-7deg) scale(1); }
+      50% { transform: rotate(9deg) scale(1.06); }
+    }
+
+    .notes-tap-tip {
+      margin-top: 8px;
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    /* ========================================
+       SECTION 3: CONFIDENCE BOOSTER
+       ======================================== */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.86);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(255, 255, 255, 0.95);
+      border-radius: 30px;
+      box-shadow: var(--shadow-card);
+      padding: clamp(24px, 5vw, 38px) clamp(18px, 4.5vw, 34px);
+      text-align: center;
+    }
+
+    .section-title {
+      margin: 12px 0 6px;
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 4.8vw, 2.2rem);
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .section-sub {
+      margin: 0 auto 22px;
+      max-width: 480px;
+      font-size: 0.98rem;
+      color: var(--ink-soft);
+      font-weight: 600;
+    }
+
+    .meter-stage {
+      position: relative;
+      max-width: 540px;
+      margin: 0 auto 24px;
+    }
+
+    .meter-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+      padding: 0 4px;
+    }
+
+    .meter-mood {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--lavender-50);
+      border: 1.5px solid var(--lavender-200);
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--ink);
+      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.3s ease;
+    }
+
+    .meter-mood.is-popping {
+      transform: scale(1.1);
+    }
+
+    .meter-pct {
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 5vw, 2.35rem);
+      font-weight: 700;
+      color: var(--lavender-600);
+      line-height: 1;
+      transition: color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .meter-pct.is-max {
+      color: var(--green-600);
+      transform: scale(1.08);
+    }
+
+    .meter-track {
+      position: relative;
+      height: 38px;
+      padding: 4px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #f0e8fb 0%, #f9f3fe 100%);
+      border: 2px solid #e0d0f7;
+      box-shadow: inset 0 3px 8px rgba(110, 82, 152, 0.14);
+      overflow: hidden;
+    }
+
+    .meter-ticks {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      justify-content: space-evenly;
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    .meter-ticks span {
+      width: 2px;
+      height: 100%;
+      background: rgba(255, 255, 255, 0.55);
+    }
+
+    .meter-fill {
+      position: relative;
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #f5a8c0 0%, #c8a6f7 48%, #7ed99d 100%);
+      background-size: 200% 100%;
+      box-shadow: 0 2px 10px rgba(145, 112, 210, 0.35), inset 0 3px 6px rgba(255, 255, 255, 0.55);
+      transition: width 0.58s cubic-bezier(0.34, 1.38, 0.64, 1);
+      overflow: hidden;
+      z-index: 2;
+    }
+
+    .meter-fill::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        -45deg,
+        rgba(255, 255, 255, 0.2) 0px,
+        rgba(255, 255, 255, 0.2) 10px,
+        transparent 10px,
+        transparent 20px
+      );
+      animation: stripeMove 1.4s linear infinite;
+    }
+
+    @keyframes stripeMove {
+      0% { background-position: 0 0; }
+      100% { background-position: 28px 0; }
+    }
+
+    .meter-track.is-maxed {
+      border-color: var(--green-300);
+      box-shadow:
+        inset 0 3px 8px rgba(56, 150, 90, 0.14),
+        0 0 0 5px rgba(147, 220, 169, 0.3),
+        0 0 24px rgba(147, 220, 169, 0.5);
+    }
+
+    .meter-popups {
+      position: absolute;
+      inset: -34px 0 auto 0;
+      height: 36px;
+      pointer-events: none;
+    }
+
+    .meter-plus {
+      position: absolute;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--green-600);
+      background: rgba(255, 255, 255, 0.92);
+      padding: 2px 10px;
+      border-radius: 999px;
+      border: 1.5px solid var(--green-300);
+      box-shadow: 0 4px 10px rgba(82, 183, 118, 0.2);
+      animation: floatUpPop 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes floatUpPop {
+      0% { transform: translate(-50%, 14px) scale(0.6); opacity: 0; }
+      25% { transform: translate(-50%, 0px) scale(1.1); opacity: 1; }
+      100% { transform: translate(-50%, -28px) scale(0.95); opacity: 0; }
+    }
+
+    .confidence-msg-box {
+      min-height: 62px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      max-width: 500px;
+      padding: 12px 18px;
+      border-radius: 18px;
+      background: var(--pink-50);
+      border: 1.5px dashed var(--pink-300);
+      font-family: var(--font-note);
+      font-size: clamp(1.12rem, 3.8vw, 1.3rem);
+      color: var(--ink);
+      line-height: 1.35;
+      transition: background 0.35s ease, border-color 0.35s ease, transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .confidence-msg-box.is-maxed {
+      background: linear-gradient(135deg, #e7faee, #f2eaff);
+      border-style: solid;
+      border-color: var(--green-300);
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: clamp(1.08rem, 3.8vw, 1.24rem);
+      box-shadow: 0 10px 24px -10px rgba(82, 183, 118, 0.32);
+    }
+
+    .confidence-msg-box.msg-pop {
+      animation: msgBounce 0.42s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    @keyframes msgBounce {
+      0% { transform: scale(0.93); }
+      50% { transform: scale(1.04); }
+      100% { transform: scale(1); }
+    }
+
+    .meter-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-subtle-reset {
+      background: none;
+      border: none;
+      color: var(--ink-muted);
+      font-family: var(--font-body);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      padding: 4px 10px;
+      border-radius: 999px;
+      transition: color 0.2s ease, background 0.2s ease;
+    }
+
+    .btn-subtle-reset:hover {
+      color: var(--lavender-600);
+      background: var(--lavender-50);
+    }
+
+    .btn-subtle-reset[hidden] {
+      display: none;
+    }
+
+    /* ========================================
+       SECTION 4: YOUR LUCKY CHARM (TEDDY + CARD)
+       ======================================== */
+    .charm-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .teddy-playground {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 6px auto 14px;
+    }
+
+    .teddy-speech {
+      position: relative;
+      padding: 9px 16px;
+      border-radius: 18px;
+      background: #fff;
+      border: 2px solid var(--green-300);
+      font-family: var(--font-note);
+      font-size: 1.08rem;
+      color: var(--ink);
+      box-shadow: 0 8px 18px -8px rgba(82, 183, 118, 0.25);
+      margin-bottom: 6px;
+      animation: softBob 3s ease-in-out infinite;
+    }
+
+    .teddy-speech::after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 50%;
+      width: 12px;
+      height: 12px;
+      background: #fff;
+      border-right: 2px solid var(--green-300);
+      border-bottom: 2px solid var(--green-300);
+      transform: translateX(-50%) rotate(45deg);
+    }
+
+    .teddy-svg-wrap {
+      width: min(58vw, 235px);
+      height: auto;
+      cursor: pointer;
+      touch-action: manipulation;
+      filter: drop-shadow(0 14px 20px rgba(124, 90, 166, 0.16));
+      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .teddy-svg-wrap:hover {
+      transform: scale(1.04) translateY(-4px);
+    }
+
+    .teddy-svg-wrap.is-cheering {
+      animation: teddyCheer 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    @keyframes teddyCheer {
+      0% { transform: scale(1) translateY(0); }
+      30% { transform: scale(1.09, 0.94) translateY(4px); }
+      60% { transform: scale(0.96, 1.06) translateY(-16px) rotate(-3deg); }
+      100% { transform: scale(1) translateY(0); }
+    }
+
+    /* Animated parts inside SVG Teddy */
+    .bear-body-bob {
+      transform-origin: 130px 180px;
+      animation: bearBreath 3.2s ease-in-out infinite;
+    }
+
+    @keyframes bearBreath {
+      0%, 100% { transform: translateY(0px) scaleY(1); }
+      50% { transform: translateY(-2.5px) scaleY(1.015); }
+    }
+
+    .bear-ear-left {
+      transform-origin: 85px 78px;
+      animation: earWiggleLeft 4.4s ease-in-out infinite;
+    }
+
+    .bear-ear-right {
+      transform-origin: 175px 78px;
+      animation: earWiggleRight 4.4s ease-in-out infinite;
+    }
+
+    @keyframes earWiggleLeft {
+      0%, 82%, 100% { transform: rotate(0deg); }
+      88% { transform: rotate(-9deg); }
+      94% { transform: rotate(3deg); }
+    }
+
+    @keyframes earWiggleRight {
+      0%, 82%, 100% { transform: rotate(0deg); }
+      88% { transform: rotate(9deg); }
+      94% { transform: rotate(-3deg); }
+    }
+
+    .bear-eyes {
+      transform-origin: 130px 102px;
+      animation: bearBlink 4.2s ease-in-out infinite;
+    }
+
+    @keyframes bearBlink {
+      0%, 91%, 100% { transform: scaleY(1); }
+      95% { transform: scaleY(0.08); }
+    }
+
+    .bear-clover-arm {
+      transform-origin: 158px 175px;
+      animation: cloverArmSway 2.8s ease-in-out infinite;
+    }
+
+    @keyframes cloverArmSway {
+      0%, 100% { transform: rotate(-3deg); }
+      50% { transform: rotate(6deg); }
+    }
+
+    .bear-wave-arm {
+      transform-origin: 94px 168px;
+      animation: pawWave 2.8s ease-in-out infinite;
+    }
+
+    @keyframes pawWave {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-9deg); }
+    }
+
+    /* Charm Card Reveal */
+    .charm-reveal-wrap {
+      width: 100%;
+      max-width: 410px;
+      margin: 26px auto 0;
+      perspective: 1200px;
+    }
+
+    .charm-reveal-wrap[hidden] {
+      display: none;
+    }
+
+    .charm-card {
+      position: relative;
+      padding: 26px 22px 22px;
+      border-radius: 26px;
+      background:
+        radial-gradient(circle at 12% 14%, rgba(255, 225, 234, 0.85), transparent 45%),
+        radial-gradient(circle at 88% 82%, rgba(216, 244, 225, 0.85), transparent 48%),
+        linear-gradient(155deg, #fffdf9 0%, #f4edff 55%, #fff0f5 100%);
+      border: 3px solid #ffffff;
+      box-shadow:
+        0 20px 44px -12px rgba(124, 90, 166, 0.28),
+        0 0 0 2px #decdfa;
+      overflow: hidden;
+      cursor: pointer;
+      touch-action: manipulation;
+      opacity: 0;
+      transform: rotateX(-24deg) scale(0.84) translateY(20px);
+      transition: opacity 0.6s ease, transform 0.75s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .charm-reveal-wrap.is-revealed .charm-card {
+      opacity: 1;
+      transform: rotateX(0deg) scale(1) translateY(0);
+    }
+
+    /* Inner scalloped dashed frame for keepsake card look */
+    .charm-card::before {
+      content: '';
+      position: absolute;
+      inset: 10px;
+      border-radius: 18px;
+      border: 2px dashed rgba(179, 146, 236, 0.6);
+      pointer-events: none;
+    }
+
+    /* Subtle diagonal foil shimmer */
+    .charm-shimmer {
+      position: absolute;
+      inset: -40%;
+      background: linear-gradient(
+        112deg,
+        transparent 38%,
+        rgba(255, 255, 255, 0.65) 48%,
+        rgba(255, 255, 255, 0.15) 54%,
+        transparent 62%
+      );
+      transform: translateX(-80%);
+      pointer-events: none;
+      animation: cardSheen 4.8s ease-in-out infinite;
+    }
+
+    @keyframes cardSheen {
+      0%, 40% { transform: translateX(-90%); }
+      75%, 100% { transform: translateX(95%); }
+    }
+
+    .charm-corner {
+      position: absolute;
+      width: 26px;
+      height: 26px;
+      pointer-events: none;
+    }
+
+    .charm-corner.tl { top: 18px; left: 18px; transform: rotate(-14deg); }
+    .charm-corner.tr { top: 18px; right: 18px; transform: rotate(14deg); }
+    .charm-corner.bl { bottom: 18px; left: 18px; transform: rotate(12deg); }
+    .charm-corner.br { bottom: 18px; right: 18px; transform: rotate(-12deg); }
+
+    .charm-official-pill {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #e7faee, #eee3ff);
+      border: 1.5px solid var(--green-300);
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--green-600);
+      margin-bottom: 12px;
+    }
+
+    .charm-badge-circle {
+      width: 126px;
+      height: 126px;
+      margin: 0 auto 10px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #ffffff 35%, #f5edff 100%);
+      border: 2.5px solid #e4d5fb;
+      box-shadow: 0 8px 20px rgba(133, 98, 173, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .charm-name {
+      margin: 4px 0 2px;
+      font-family: var(--font-hand);
+      font-size: 2.55rem;
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--ink);
+    }
+
+    .charm-tagline {
+      margin: 0 0 12px;
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--lavender-600);
+    }
+
+    .charm-from-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 15px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid var(--pink-300);
+      font-family: var(--font-note);
+      font-size: 1.05rem;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .charm-stamp {
+      position: absolute;
+      top: 52px;
+      right: 20px;
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      border: 2.5px dashed rgba(82, 183, 118, 0.72);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-size: 0.56rem;
+      font-weight: 700;
+      line-height: 1.1;
+      text-transform: uppercase;
+      color: var(--green-600);
+      background: rgba(231, 250, 238, 0.65);
+      transform: rotate(15deg) scale(1.7);
+      opacity: 0;
+      transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) 0.35s, opacity 0.35s ease 0.35s;
+      pointer-events: none;
+    }
+
+    @media (max-width: 420px) {
+      .charm-stamp {
+        width: 54px;
+        height: 54px;
+        top: 50px;
+        right: 14px;
+        font-size: 0.5rem;
+      }
+    }
+
+    .charm-reveal-wrap.is-revealed .charm-stamp {
+      transform: rotate(15deg) scale(1);
+      opacity: 0.92;
+    }
+
+    .screenshot-note {
+      margin: 14px auto 0;
+      padding: 10px 14px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid var(--lavender-200);
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--ink-soft);
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      max-width: 390px;
+    }
+
+    /* ========================================
+       SECTION 5: A MESSAGE FROM PIYU
+       ======================================== */
+    .letter-paper {
+      position: relative;
+      max-width: 620px;
+      margin: 14px auto 0;
+      padding: clamp(28px, 5.5vw, 42px) clamp(20px, 5vw, 38px) clamp(26px, 5vw, 36px);
+      border-radius: 26px;
+      background:
+        repeating-linear-gradient(
+          to bottom,
+          transparent 0px,
+          transparent 35px,
+          rgba(198, 178, 236, 0.16) 35px,
+          rgba(198, 178, 236, 0.16) 36.5px
+        ),
+        linear-gradient(170deg, #fffef9 0%, #fff7fa 100%);
+      border: 2.5px solid #eadcf9;
+      box-shadow: var(--shadow-card);
+      text-align: left;
+    }
+
+    .washi-tape {
+      position: absolute;
+      top: -12px;
+      width: 96px;
+      height: 24px;
+      border-radius: 4px;
+      opacity: 0.85;
+      box-shadow: 0 3px 6px rgba(100, 74, 130, 0.12);
+    }
+
+    .washi-left {
+      left: 24px;
+      background: repeating-linear-gradient(45deg, #eadcfc, #eadcfc 8px, #f7ebff 8px, #f7ebff 16px);
+      transform: rotate(-5deg);
+    }
+
+    .washi-right {
+      right: 24px;
+      background: repeating-linear-gradient(-45deg, #ffdbe7, #ffdbe7 8px, #ffedf3 8px, #ffedf3 16px);
+      transform: rotate(5deg);
+    }
+
+    .letter-salutation {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--pink-500);
+      background: var(--pink-50);
+      border: 1.5px solid var(--pink-300);
+      padding: 4px 13px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .handwritten-msg {
+      font-family: var(--font-hand);
+      font-size: clamp(1.42rem, 4.4vw, 1.82rem);
+      font-weight: 600;
+      line-height: 1.48;
+      color: var(--ink);
+    }
+
+    .msg-line {
+      display: block;
+      margin-bottom: 12px;
+      opacity: 0;
+      transform: translateY(14px);
+      clip-path: inset(-10px 100% -10px -10px);
+      transition:
+        opacity 0.55s ease,
+        transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+        clip-path 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+      transition-delay: var(--ldelay, 0s);
+    }
+
+    .letter-section.in-view .msg-line {
+      opacity: 1;
+      transform: translateY(0);
+      clip-path: inset(-10px -10px -10px -10px);
+    }
+
+    .signature-row {
+      margin-top: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 10px;
+      opacity: 0;
+      transform: translateY(10px) scale(0.94);
+      transition: opacity 0.6s ease 1.35s, transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 1.35s;
+    }
+
+    .letter-section.in-view .signature-row {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .signature-text {
+      font-family: var(--font-hand);
+      font-size: clamp(1.9rem, 5.4vw, 2.35rem);
+      font-weight: 700;
+      color: var(--lavender-600);
+    }
+
+    .sig-flourish-path {
+      stroke-dasharray: 130;
+      stroke-dashoffset: 130;
+      transition: stroke-dashoffset 0.8s ease 1.5s;
+    }
+
+    .letter-section.in-view .sig-flourish-path {
+      stroke-dashoffset: 0;
+    }
+
+    /* Footer Floating Wishes */
+    .closing-zone {
+      position: relative;
+      margin-top: 34px;
+      padding: 28px 14px 16px;
+      text-align: center;
+      overflow: hidden;
+      border-radius: 26px;
+    }
+
+    .closing-floaters {
+      position: relative;
+      height: 110px;
+      max-width: 440px;
+      margin: 0 auto 10px;
+      pointer-events: none;
+    }
+
+    .closing-floater {
+      position: absolute;
+      bottom: 0;
+      animation: gentleRise var(--fdur, 5.2s) ease-in-out infinite;
+      animation-delay: var(--fdelay, 0s);
+      opacity: 0;
+    }
+
+    @keyframes gentleRise {
+      0% {
+        transform: translateY(12px) translateX(0) scale(0.7) rotate(-8deg);
+        opacity: 0;
+      }
+      22% {
+        opacity: 0.92;
+      }
+      55% {
+        transform: translateY(-42px) translateX(var(--fsway, 10px)) scale(1.06) rotate(8deg);
+        opacity: 0.95;
+      }
+      100% {
+        transform: translateY(-92px) translateX(calc(var(--fsway, 10px) * -0.7)) scale(0.85) rotate(-6deg);
+        opacity: 0;
+      }
+    }
+
+    .closing-caption {
+      font-family: var(--font-note);
+      font-size: 1.12rem;
+      color: var(--ink-soft);
+      margin: 0 0 14px;
+    }
+
+    /* Responsive Desktop Tweaks */
+    @media (min-width: 720px) {
+      .notes-top {
+        gap: 20px 36px;
+      }
+      .notes-bottom {
+        gap: 18px 26px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .sticky-note,
+      .hero-word,
+      .reveal-on-scroll,
+      .msg-line,
+      .signature-row {
+        opacity: 1 !important;
+        transform: none !important;
+        clip-path: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Soft Watercolor Background Blobs -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Ambient Floating Clovers, Stars & Hearts -->
+  <div class="ambient-sky" id="ambientSky" aria-hidden="true"></div>
+
+  <!-- Particle Burst & Confetti Layers -->
+  <div class="burst-layer" id="burstLayer" aria-hidden="true"></div>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <!-- Hidden Reusable SVG Definitions -->
+  <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true">
+    <defs>
+      <radialGradient id="furGrad" cx="45%" cy="35%" r="65%">
+        <stop offset="0%" stop-color="#F6D5B0" />
+        <stop offset="100%" stop-color="#DFAC79" />
+      </radialGradient>
+
+      <!-- Cute 4-Leaf Clover -->
+      <g id="icon-clover">
+        <path d="M50 52 Q52 72 43 89" stroke="#3E9C60" stroke-width="6.5" stroke-linecap="round" fill="none" />
+        <g fill="#5EC582" stroke="#3A9459" stroke-width="2.5" stroke-linejoin="round">
+          <path d="M50 50 C41 37,31 31,35 20 C38 12,47 15,50 23 C53 15,62 12,65 20 C69 31,59 37,50 50 Z" transform="rotate(-45 50 50)" />
+          <path d="M50 50 C41 37,31 31,35 20 C38 12,47 15,50 23 C53 15,62 12,65 20 C69 31,59 37,50 50 Z" transform="rotate(45 50 50)" />
+          <path d="M50 50 C41 37,31 31,35 20 C38 12,47 15,50 23 C53 15,62 12,65 20 C69 31,59 37,50 50 Z" transform="rotate(135 50 50)" />
+          <path d="M50 50 C41 37,31 31,35 20 C38 12,47 15,50 23 C53 15,62 12,65 20 C69 31,59 37,50 50 Z" transform="rotate(-135 50 50)" />
+        </g>
+        <g fill="#A6EBBF" opacity="0.72">
+          <ellipse cx="44" cy="28" rx="4" ry="7" transform="rotate(-45 50 50)" />
+          <ellipse cx="44" cy="28" rx="4" ry="7" transform="rotate(45 50 50)" />
+          <ellipse cx="44" cy="28" rx="4" ry="7" transform="rotate(135 50 50)" />
+          <ellipse cx="44" cy="28" rx="4" ry="7" transform="rotate(-135 50 50)" />
+        </g>
+        <circle cx="50" cy="50" r="4" fill="#3E9C60" />
+      </g>
+
+      <!-- Cute 4-Point Sparkle Star -->
+      <g id="icon-sparkle">
+        <path d="M50 8 C54 34,66 46,92 50 C66 54,54 66,50 92 C46 66,34 54,8 50 C34 46,46 34,50 8 Z" fill="#FFD97D" stroke="#F0B849" stroke-width="2.5" stroke-linejoin="round" />
+        <circle cx="44" cy="42" r="5" fill="#FFF7D6" opacity="0.85" />
+      </g>
+
+      <!-- Cute Round Star -->
+      <g id="icon-star">
+        <path d="M50 10 L61 34 L88 37 L68 55 L73 82 L50 69 L27 82 L32 55 L12 37 L39 34 Z" fill="#FFE082" stroke="#EAB84A" stroke-width="3.5" stroke-linejoin="round" />
+        <circle cx="44" cy="41" r="4.5" fill="#FFF9E0" opacity="0.8" />
+      </g>
+
+      <!-- Cute Friendly Heart -->
+      <g id="icon-heart">
+        <path d="M50 84 C20 64,12 43,16 29 C20 17,34 14,44 22 C47 24.5,49 27.5,50 30 C51 27.5,53 24.5,56 22 C66 14,80 17,84 29 C88 43,80 64,50 84 Z" fill="#F8A1BA" stroke="#DE6F91" stroke-width="3" stroke-linejoin="round" />
+        <ellipse cx="33" cy="32" rx="6" ry="3.5" transform="rotate(-30 33 32)" fill="#FFE7EE" opacity="0.85" />
+      </g>
+    </defs>
+  </svg>
+
+  <!-- =========================================================
+       SECTION 1 — A LITTLE SURPRISE
+       ========================================================= -->
+  <section class="stage-envelope" id="stageEnvelope" aria-label="A Little Surprise">
+    <div class="intro-badge">
+      <svg width="18" height="18" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-clover" /></svg>
+      <span>Special delivery from Piyu</span>
+    </div>
+
+    <h1 class="intro-prompt">A little something before your exam tomorrow...</h1>
+
+    <div
+      class="envelope-arena"
+      id="envelopeArena"
+      role="button"
+      tabindex="0"
+      aria-label="Tap to open envelope"
+    >
+      <!-- Floating Decorative Icons -->
+      <svg class="env-sparkle s1" width="28" height="28" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-sparkle" /></svg>
+      <svg class="env-sparkle s2" width="30" height="30" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-clover" /></svg>
+      <svg class="env-sparkle s3" width="24" height="24" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-heart" /></svg>
+      <svg class="env-sparkle s4" width="26" height="26" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-star" /></svg>
+
+      <div class="envelope-shadow" aria-hidden="true"></div>
+
+      <div class="envelope-float">
+        <!-- Back & Inner Lining -->
+        <div class="envelope-back">
+          <div class="envelope-lining"></div>
+        </div>
+
+        <!-- Inner Peeking Letter Card -->
+        <div class="envelope-letter">
+          <svg width="32" height="32" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-clover" /></svg>
+          <div class="letter-mini-tag">For Shriti ✨</div>
+          <div class="letter-mini-sub">Good vibes inside!</div>
+        </div>
+
+        <!-- Front Pocket SVG Triangles -->
+        <div class="envelope-pocket">
+          <svg viewBox="0 0 330 225" preserveAspectRatio="none">
+            <polygon points="0,0 165,128 0,225" fill="#FBEFF8" stroke="#E8D6F7" stroke-width="2" />
+            <polygon points="330,0 165,128 330,225" fill="#F8EBF6" stroke="#E8D6F7" stroke-width="2" />
+            <polygon points="0,225 165,112 330,225" fill="#FFFDF9" stroke="#E4D0F5" stroke-width="2.5" />
+          </svg>
+        </div>
+
+        <!-- Top Animated 3D Flap -->
+        <div class="envelope-flap">
+          <svg class="flap-face" viewBox="0 0 330 130" preserveAspectRatio="none">
+            <path d="M2,2 L328,2 L165,124 Z" fill="#FFFDF9" stroke="#E3CEF5" stroke-width="3" stroke-linejoin="round" />
+          </svg>
+          <svg class="flap-face flap-face-back" viewBox="0 0 330 130" preserveAspectRatio="none">
+            <path d="M2,2 L328,2 L165,124 Z" fill="#EFE1FF" stroke="#DFC8F6" stroke-width="3" stroke-linejoin="round" />
+          </svg>
+        </div>
+
+        <!-- Stamp, Address & Wax Seal -->
+        <div class="envelope-front-details">
+          <div class="postage-stamp">
+            <svg width="24" height="24" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-clover" /></svg>
+            <span>LUCKY</span>
+          </div>
+          <div class="envelope-address">
+            <div class="to-line">To: Shriti</div>
+            <div class="from-line">From: Piyu</div>
+          </div>
+        </div>
+
+        <div class="wax-seal" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 100 100">
+            <g fill="#FFFDF7">
+              <path d="M50 50 C41 37,31 31,35 20 C38 12,47 15,50 23 C53 15,62 12,65 20 C69 31,59 37,50 50 Z" transform="rotate(-45 50 50)" />
+              <path d="M50 50 C41 37,31 31,35 20 C38 12,47 15,50 23 C53 15,62 12,65 20 C69 31,59 37,50 50 Z" transform="rotate(45 50 50)" />
+              <path d="M50 50 C41 37,31 31,35 20 C38 12,47 15,50 23 C53 15,62 12,65 20 C69 31,59 37,50 50 Z" transform="rotate(135 50 50)" />
+              <path d="M50 50 C41 37,31 31,35 20 C38 12,47 15,50 23 C53 15,62 12,65 20 C69 31,59 37,50 50 Z" transform="rotate(-135 50 50)" />
+            </g>
+            <path d="M50 52 Q52 72 44 86" stroke="#FFFDF7" stroke-width="6" stroke-linecap="round" fill="none" />
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <button class="btn-cute btn-lavender" id="openEnvelopeBtn" type="button">
+      <span>Tap to open</span>
+      <svg width="20" height="20" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-sparkle" /></svg>
+    </button>
+    <p class="tap-hint">Tap the envelope or button above ✨</p>
+  </section>
+
+  <!-- =========================================================
+       MAIN JOURNEY (SECTIONS 2 - 5)
+       ========================================================= -->
+  <main class="main-journey" id="mainJourney" hidden>
+    <header class="mini-topbar">
+      <div class="topbar-brand">
+        <svg width="22" height="22" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-clover" /></svg>
+        <span>Good Luck, Shriti!</span>
+      </div>
+      <button class="btn-replay-mini" id="replayIntroBtn" type="button" title="Replay envelope intro">
+        <span>✉️ Replay</span>
+      </button>
+    </header>
+
+    <!-- =======================================================
+         SECTION 2 — SENDING YOU GOOD LUCK
+         ======================================================= -->
+    <section class="section-block luck-section reveal-on-scroll" id="sectionLuck" aria-label="Sending You Good Luck">
+      <span class="section-pill">
+        <svg width="15" height="15" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-star" /></svg>
+        <span>Sending You Good Luck</span>
+      </span>
+
+      <div class="luck-constellation">
+        <!-- Top Handwritten Sticky Notes -->
+        <div class="notes-cluster notes-top">
+          <div class="sticky-note note-lavender" style="--tilt:-4deg; --tape-rot:-4deg; --delay:0.5s" tabindex="0">
+            Trust yourself.
+            <svg class="note-doodle" width="20" height="20" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-star" /></svg>
+          </div>
+          <div class="sticky-note note-butter" style="--tilt:3.5deg; --tape-rot:3deg; --delay:0.72s" tabindex="0">
+            Don't overthink.
+            <svg class="note-doodle" width="20" height="20" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-clover" /></svg>
+          </div>
+        </div>
+
+        <!-- Animated Heading -->
+        <div class="hero-heading-box">
+          <h2 class="hero-luck-title">
+            <span class="hero-word" style="--wdelay:0.08s">ALL</span>
+            <span class="hero-word" style="--wdelay:0.16s">THE</span>
+            <span class="hero-word" style="--wdelay:0.24s">BEST,</span>
+            <span style="white-space:nowrap;display:inline-block">
+              <span class="hero-word shriti-highlight" style="--wdelay:0.34s">
+                SHRITI!!
+                <svg class="title-underline-svg" viewBox="0 0 240 16" preserveAspectRatio="none" aria-hidden="true">
+                  <path
+                    class="title-underline-path"
+                    d="M6 10 Q42 2, 78 9 T150 9 T234 8"
+                    fill="none"
+                    stroke="#F39BB5"
+                    stroke-width="6"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+              <button
+                class="hero-word hero-clover-btn"
+                id="heroCloverBtn"
+                type="button"
+                style="--wdelay:0.44s"
+                aria-label="Four-leaf clover sparkle"
+                title="Tap for extra sparkle!"
+              >
+                <svg viewBox="0 0 100 100"><use href="#icon-clover" /></svg>
+              </button>
+            </span>
+          </h2>
+        </div>
+
+        <!-- Bottom Handwritten Sticky Notes -->
+        <div class="notes-cluster notes-bottom">
+          <div class="sticky-note note-mint" style="--tilt:-3deg; --tape-rot:2deg; --delay:0.94s" tabindex="0">
+            Stay calm.
+            <svg class="note-doodle" width="19" height="19" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-sparkle" /></svg>
+          </div>
+          <div class="sticky-note note-pink" style="--tilt:2.2deg; --tape-rot:-3deg; --delay:1.16s" tabindex="0">
+            You know more than you think.
+            <svg class="note-doodle" width="19" height="19" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-heart" /></svg>
+          </div>
+          <div class="sticky-note note-peach" style="--tilt:-2.5deg; --tape-rot:4deg; --delay:1.38s" tabindex="0">
+            Just give your best.
+            <svg class="note-doodle" width="19" height="19" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-star" /></svg>
+          </div>
+        </div>
+      </div>
+      <p class="notes-tap-tip">Tap any little note for a lucky wiggle ✨</p>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="line"></span>
+      <svg width="20" height="20" viewBox="0 0 100 100"><use href="#icon-clover" /></svg>
+      <span class="line"></span>
+    </div>
+
+    <!-- =======================================================
+         SECTION 3 — CONFIDENCE BOOSTER
+         ======================================================= -->
+    <section class="section-block reveal-on-scroll" id="sectionConfidence" aria-label="Confidence Booster">
+      <div class="glass-card">
+        <span class="section-pill">
+          <svg width="15" height="15" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-sparkle" /></svg>
+          <span>Confidence Booster</span>
+        </span>
+        <h2 class="section-title">Exam-Eve Power Up!</h2>
+        <p class="section-sub">Feeling nervous? Give this little meter a few taps to charge up your confidence.</p>
+
+        <div class="meter-stage">
+          <div class="meter-popups" id="meterPopups" aria-hidden="true"></div>
+          <div class="meter-header">
+            <div class="meter-mood" id="meterMood">
+              <span id="moodIcon">🌱</span>
+              <span id="moodLabel">Warming up</span>
+            </div>
+            <div class="meter-pct" id="confidencePct">0%</div>
+          </div>
+
+          <div class="meter-track" id="meterTrack" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="meter-fill" id="meterFill"></div>
+            <div class="meter-ticks" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="confidence-msg-box" id="confidenceMsg" aria-live="polite">
+          Start at 0% — tap below to charge up your confidence! ✨
+        </div>
+
+        <div class="meter-actions">
+          <button class="btn-cute btn-pink" id="rechargeBtn" type="button">
+            <span>Recharge my confidence</span>
+            <svg width="20" height="20" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-sparkle" /></svg>
+          </button>
+          <button class="btn-subtle-reset" id="resetMeterBtn" type="button" hidden>
+            ↻ Charge again from 0%
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="line"></span>
+      <svg width="20" height="20" viewBox="0 0 100 100"><use href="#icon-heart" /></svg>
+      <span class="line"></span>
+    </div>
+
+    <!-- =======================================================
+         SECTION 4 — YOUR LUCKY CHARM
+         ======================================================= -->
+    <section class="section-block reveal-on-scroll" id="sectionCharm" aria-label="Your Lucky Charm">
+      <div class="glass-card charm-stage">
+        <span class="section-pill">
+          <svg width="15" height="15" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-clover" /></svg>
+          <span>Your Lucky Charm</span>
+        </span>
+        <h2 class="section-title">A Lucky Little Companion</h2>
+        <p class="section-sub">This tiny bear found the luckiest four-leaf clover just for you!</p>
+
+        <div class="teddy-playground">
+          <div class="teddy-speech" id="teddySpeech">I brought extra luck for Shriti! 🍀</div>
+          <div class="teddy-svg-wrap" id="teddyHero" role="button" tabindex="0" aria-label="Cute teddy bear holding a four-leaf clover">
+            <svg viewBox="0 0 260 250" width="100%" height="100%">
+              <ellipse cx="130" cy="236" rx="74" ry="11" fill="#8C67AD" opacity="0.14" />
+              <g class="bear-ear-left">
+                <circle cx="72" cy="66" r="27" fill="url(#furGrad)" stroke="#5C403A" stroke-width="4" />
+                <circle cx="74" cy="68" r="14.5" fill="#F9C5CF" />
+              </g>
+              <g class="bear-ear-right">
+                <circle cx="188" cy="66" r="27" fill="url(#furGrad)" stroke="#5C403A" stroke-width="4" />
+                <circle cx="186" cy="68" r="14.5" fill="#F9C5CF" />
+              </g>
+              <g class="bear-body-bob">
+                <ellipse cx="130" cy="180" rx="56" ry="50" fill="url(#furGrad)" stroke="#5C403A" stroke-width="4" />
+                <ellipse cx="130" cy="186" rx="35" ry="33" fill="#FFF5E9" />
+                <g transform="translate(130, 151)">
+                  <path d="M-4 0 L-22 -11 C-26 -5,-26 5,-22 11 Z" fill="#C9B0F5" stroke="#5C403A" stroke-width="3" stroke-linejoin="round" />
+                  <path d="M4 0 L22 -11 C26 -5,26 5,22 11 Z" fill="#C9B0F5" stroke="#5C403A" stroke-width="3" stroke-linejoin="round" />
+                  <circle cx="0" cy="0" r="6.5" fill="#E3D2FC" stroke="#5C403A" stroke-width="3" />
+                </g>
+                <g transform="translate(88, 218) rotate(-14)">
+                  <ellipse cx="0" cy="0" rx="23" ry="18" fill="url(#furGrad)" stroke="#5C403A" stroke-width="4" />
+                  <ellipse cx="0" cy="1" rx="13" ry="10" fill="#FAD3DC" />
+                  <circle cx="-6" cy="-10" r="2.2" fill="#E89DB0" />
+                  <circle cx="0" cy="-12" r="2.2" fill="#E89DB0" />
+                  <circle cx="6" cy="-10" r="2.2" fill="#E89DB0" />
+                </g>
+                <g transform="translate(172, 218) rotate(14)">
+                  <ellipse cx="0" cy="0" rx="23" ry="18" fill="url(#furGrad)" stroke="#5C403A" stroke-width="4" />
+                  <ellipse cx="0" cy="1" rx="13" ry="10" fill="#FAD3DC" />
+                  <circle cx="-6" cy="-10" r="2.2" fill="#E89DB0" />
+                  <circle cx="0" cy="-12" r="2.2" fill="#E89DB0" />
+                  <circle cx="6" cy="-10" r="2.2" fill="#E89DB0" />
+                </g>
+                <g class="bear-wave-arm">
+                  <ellipse cx="75" cy="166" rx="17" ry="23" transform="rotate(34 75 166)" fill="url(#furGrad)" stroke="#5C403A" stroke-width="4" />
+                  <circle cx="69" cy="157" r="7" fill="#FAD3DC" opacity="0.7" />
+                </g>
+                <g class="bear-clover-arm">
+                  <g transform="translate(166, 98) rotate(14) scale(0.76)">
+                    <path d="M50 52 Q52 80 42 104" stroke="#3E9C60" stroke-width="7" stroke-linecap="round" fill="none" />
+                    <g fill="#61CA86" stroke="#388E56" stroke-width="3" stroke-linejoin="round">
+                      <path d="M50 50 C41 37,31 31,35 20 C38 12,47 15,50 23 C53 15,62 12,65 20 C69 31,59 37,50 50 Z" transform="rotate(-45 50 50)" />
+                      <path d="M50 50 C41 37,31 31,35 20 C38 12,47 15,50 23 C53 15,62 12,65 20 C69 31,59 37,50 50 Z" transform="rotate(45 50 50)" />
+                      <path d="M50 50 C41 37,31 31,35 20 C38 12,47 15,50 23 C53 15,62 12,65 20 C69 31,59 37,50 50 Z" transform="rotate(135 50 50)" />
+                      <path d="M50 50 C41 37,31 31,35 20 C38 12,47 15,50 23 C53 15,62 12,65 20 C69 31,59 37,50 50 Z" transform="rotate(-135 50 50)" />
+                    </g>
+                    <g fill="#A9EEC1" opacity="0.78">
+                      <ellipse cx="44" cy="28" rx="4" ry="7" transform="rotate(-45 50 50)" />
+                      <ellipse cx="44" cy="28" rx="4" ry="7" transform="rotate(45 50 50)" />
+                      <ellipse cx="44" cy="28" rx="4" ry="7" transform="rotate(135 50 50)" />
+                      <ellipse cx="44" cy="28" rx="4" ry="7" transform="rotate(-135 50 50)" />
+                    </g>
+                    <circle cx="50" cy="50" r="4" fill="#388E56" />
+                  </g>
+                  <ellipse cx="182" cy="176" rx="18" ry="22" transform="rotate(-24 182 176)" fill="url(#furGrad)" stroke="#5C403A" stroke-width="4" />
+                  <circle cx="186" cy="172" r="7" fill="#FAD3DC" opacity="0.75" />
+                </g>
+              </g>
+              <ellipse cx="130" cy="104" rx="66" ry="56" fill="url(#furGrad)" stroke="#5C403A" stroke-width="4" />
+              <path d="M123 48 Q128 38 135 46 Q142 39 143 49" fill="none" stroke="#5C403A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+              <ellipse cx="86" cy="116" rx="12" ry="7.5" fill="#F89CB2" opacity="0.65" />
+              <ellipse cx="174" cy="116" rx="12" ry="7.5" fill="#F89CB2" opacity="0.65" />
+              <g class="bear-eyes">
+                <circle cx="102" cy="100" r="7.2" fill="#3F2B2E" />
+                <circle cx="99.5" cy="97.5" r="2.6" fill="#FFFFFF" />
+                <circle cx="104.5" cy="102.5" r="1.2" fill="#FFFFFF" />
+                <circle cx="158" cy="100" r="7.2" fill="#3F2B2E" />
+                <circle cx="155.5" cy="97.5" r="2.6" fill="#FFFFFF" />
+                <circle cx="160.5" cy="102.5" r="1.2" fill="#FFFFFF" />
+              </g>
+              <ellipse cx="130" cy="119" rx="24" ry="18" fill="#FFF5E9" />
+              <ellipse cx="130" cy="112.5" rx="8" ry="5.5" fill="#5C403A" />
+              <ellipse cx="128" cy="111" rx="2.5" ry="1.4" fill="#FFFFFF" opacity="0.7" />
+              <path d="M130 118 L130 123 M120.5 123 Q125.2 129.5 130 123.5 Q134.8 129.5 139.5 123" fill="none" stroke="#5C403A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+              <use href="#icon-sparkle" x="206" y="72" width="24" height="24" />
+              <use href="#icon-heart" x="38" y="128" width="20" height="20" />
+            </svg>
+          </div>
+        </div>
+
+        <button class="btn-cute btn-mint" id="claimCharmBtn" type="button">
+          <span>Claim your good luck charm</span>
+          <svg width="21" height="21" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-clover" /></svg>
+        </button>
+
+        <!-- Revealed Good Luck Charm Keepsake Card -->
+        <div class="charm-reveal-wrap" id="charmRevealWrap" hidden>
+          <div class="charm-card" id="charmCard" role="button" tabindex="0" aria-label="Official Good Luck Charm Card for Shriti">
+            <div class="charm-shimmer" aria-hidden="true"></div>
+
+            <svg class="charm-corner tl" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-clover" /></svg>
+            <svg class="charm-corner tr" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-clover" /></svg>
+            <svg class="charm-corner bl" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-clover" /></svg>
+            <svg class="charm-corner br" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-clover" /></svg>
+
+            <div class="charm-stamp" aria-hidden="true">
+              <span>100%</span>
+              <span>LUCKY</span>
+              <span>🍀</span>
+            </div>
+
+            <div class="charm-official-pill">
+              <svg width="15" height="15" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-star" /></svg>
+              <span>Official Good Luck Charm</span>
+              <svg width="15" height="15" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-star" /></svg>
+            </div>
+
+            <div class="charm-badge-circle">
+              <svg viewBox="0 0 260 250" width="106" height="106" aria-hidden="true">
+                <ellipse cx="130" cy="236" rx="74" ry="11" fill="#8C67AD" opacity="0.14" />
+                <g class="bear-ear-left">
+                  <circle cx="72" cy="66" r="27" fill="url(#furGrad)" stroke="#5C403A" stroke-width="4" />
+                  <circle cx="74" cy="68" r="14.5" fill="#F9C5CF" />
+                </g>
+                <g class="bear-ear-right">
+                  <circle cx="188" cy="66" r="27" fill="url(#furGrad)" stroke="#5C403A" stroke-width="4" />
+                  <circle cx="186" cy="68" r="14.5" fill="#F9C5CF" />
+                </g>
+                <g class="bear-body-bob">
+                  <ellipse cx="130" cy="180" rx="56" ry="50" fill="url(#furGrad)" stroke="#5C403A" stroke-width="4" />
+                  <ellipse cx="130" cy="186" rx="35" ry="33" fill="#FFF5E9" />
+                  <g transform="translate(130, 151)">
+                    <path d="M-4 0 L-22 -11 C-26 -5,-26 5,-22 11 Z" fill="#C9B0F5" stroke="#5C403A" stroke-width="3" stroke-linejoin="round" />
+                    <path d="M4 0 L22 -11 C26 -5,26 5,22 11 Z" fill="#C9B0F5" stroke="#5C403A" stroke-width="3" stroke-linejoin="round" />
+                    <circle cx="0" cy="0" r="6.5" fill="#E3D2FC" stroke="#5C403A" stroke-width="3" />
+                  </g>
+                  <g transform="translate(88, 218) rotate(-14)">
+                    <ellipse cx="0" cy="0" rx="23" ry="18" fill="url(#furGrad)" stroke="#5C403A" stroke-width="4" />
+                    <ellipse cx="0" cy="1" rx="13" ry="10" fill="#FAD3DC" />
+                  </g>
+                  <g transform="translate(172, 218) rotate(14)">
+                    <ellipse cx="0" cy="0" rx="23" ry="18" fill="url(#furGrad)" stroke="#5C403A" stroke-width="4" />
+                    <ellipse cx="0" cy="1" rx="13" ry="10" fill="#FAD3DC" />
+                  </g>
+                  <g class="bear-wave-arm">
+                    <ellipse cx="75" cy="166" rx="17" ry="23" transform="rotate(34 75 166)" fill="url(#furGrad)" stroke="#5C403A" stroke-width="4" />
+                  </g>
+                  <g class="bear-clover-arm">
+                    <g transform="translate(166, 98) rotate(14) scale(0.76)">
+                      <path d="M50 52 Q52 80 42 104" stroke="#3E9C60" stroke-width="7" stroke-linecap="round" fill="none" />
+                      <g fill="#61CA86" stroke="#388E56" stroke-width="3" stroke-linejoin="round">
+                        <path d="M50 50 C41 37,31 31,35 20 C38 12,47 15,50 23 C53 15,62 12,65 20 C69 31,59 37,50 50 Z" transform="rotate(-45 50 50)" />
+                        <path d="M50 50 C41 37,31 31,35 20 C38 12,47 15,50 23 C53 15,62 12,65 20 C69 31,59 37,50 50 Z" transform="rotate(45 50 50)" />
+                        <path d="M50 50 C41 37,31 31,35 20 C38 12,47 15,50 23 C53 15,62 12,65 20 C69 31,59 37,50 50 Z" transform="rotate(135 50 50)" />
+                        <path d="M50 50 C41 37,31 31,35 20 C38 12,47 15,50 23 C53 15,62 12,65 20 C69 31,59 37,50 50 Z" transform="rotate(-135 50 50)" />
+                      </g>
+                      <circle cx="50" cy="50" r="4" fill="#388E56" />
+                    </g>
+                    <ellipse cx="182" cy="176" rx="18" ry="22" transform="rotate(-24 182 176)" fill="url(#furGrad)" stroke="#5C403A" stroke-width="4" />
+                  </g>
+                </g>
+                <ellipse cx="130" cy="104" rx="66" ry="56" fill="url(#furGrad)" stroke="#5C403A" stroke-width="4" />
+                <ellipse cx="86" cy="116" rx="12" ry="7.5" fill="#F89CB2" opacity="0.65" />
+                <ellipse cx="174" cy="116" rx="12" ry="7.5" fill="#F89CB2" opacity="0.65" />
+                <g class="bear-eyes">
+                  <circle cx="102" cy="100" r="7.2" fill="#3F2B2E" />
+                  <circle cx="99.5" cy="97.5" r="2.6" fill="#FFFFFF" />
+                  <circle cx="158" cy="100" r="7.2" fill="#3F2B2E" />
+                  <circle cx="155.5" cy="97.5" r="2.6" fill="#FFFFFF" />
+                </g>
+                <ellipse cx="130" cy="119" rx="24" ry="18" fill="#FFF5E9" />
+                <ellipse cx="130" cy="112.5" rx="8" ry="5.5" fill="#5C403A" />
+                <path d="M130 118 L130 123 M120.5 123 Q125.2 129.5 130 123.5 Q134.8 129.5 139.5 123" fill="none" stroke="#5C403A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <div class="charm-name">Shriti</div>
+            <div class="charm-tagline">You've got this! ✨</div>
+
+            <div class="charm-from-pill">
+              <svg width="16" height="16" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-clover" /></svg>
+              <span>Specially sent by Piyu</span>
+              <svg width="16" height="16" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-heart" /></svg>
+            </div>
+          </div>
+
+          <div class="screenshot-note">
+            <span>📸</span>
+            <span>Take a screenshot of this card and keep it with you for good luck!</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="line"></span>
+      <svg width="20" height="20" viewBox="0 0 100 100"><use href="#icon-star" /></svg>
+      <span class="line"></span>
+    </div>
+
+    <!-- =======================================================
+         SECTION 5 — A MESSAGE FROM PIYU
+         ======================================================= -->
+    <section class="section-block letter-section reveal-on-scroll" id="sectionMessage" aria-label="A Message from Piyu">
+      <div class="letter-paper">
+        <div class="washi-tape washi-left" aria-hidden="true"></div>
+        <div class="washi-tape washi-right" aria-hidden="true"></div>
+
+        <div class="letter-salutation">
+          <svg width="16" height="16" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-heart" /></svg>
+          <span>A message from Piyu</span>
+        </div>
+
+        <div class="handwritten-msg">
+          <span class="msg-line" style="--ldelay:0.08s">All the best for tomorrowww!! ❤️</span>
+          <span class="msg-line" style="--ldelay:0.32s">Don't stress too much, okay? Just stay calm, trust yourself and give your best.</span>
+          <span class="msg-line" style="--ldelay:0.65s">Don't put too much pressure on yourself. No matter how the exam goes, I'm proud of you for trying.</span>
+          <span class="msg-line" style="--ldelay:1.02s">I believe in youuu!! Now go ace that exammm!! 🍀</span>
+        </div>
+
+        <div class="signature-row">
+          <svg width="78" height="24" viewBox="0 0 90 26" aria-hidden="true">
+            <path class="sig-flourish-path" d="M4 16 Q26 4, 46 14 T84 10" fill="none" stroke="#B392EC" stroke-width="3.5" stroke-linecap="round" />
+          </svg>
+          <span class="signature-text">— Piyu</span>
+          <svg width="24" height="24" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-clover" /></svg>
+        </div>
+      </div>
+
+      <!-- Gently Floating Hearts, Stars & Clovers Footer -->
+      <div class="closing-zone">
+        <div class="closing-floaters" id="closingFloaters" aria-hidden="true"></div>
+        <p class="closing-caption">Sending you calm minds, happy smiles &amp; four-leaf luck ✨</p>
+        <button class="btn-cute btn-lavender" id="footerReplayBtn" type="button">
+          <span>Open the surprise again</span>
+          <svg width="19" height="19" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-clover" /></svg>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const stageEnvelope = document.getElementById('stageEnvelope');
+      const envelopeArena = document.getElementById('envelopeArena');
+      const openEnvelopeBtn = document.getElementById('openEnvelopeBtn');
+      const mainJourney = document.getElementById('mainJourney');
+      const replayIntroBtn = document.getElementById('replayIntroBtn');
+      const footerReplayBtn = document.getElementById('footerReplayBtn');
+      const burstLayer = document.getElementById('burstLayer');
+      const ambientSky = document.getElementById('ambientSky');
+      const closingFloaters = document.getElementById('closingFloaters');
+      const heroCloverBtn = document.getElementById('heroCloverBtn');
+
+      const stickyNotes = document.querySelectorAll('.sticky-note');
+      const revealBlocks = document.querySelectorAll('.reveal-on-scroll');
+
+      // Confidence Meter Elements
+      const rechargeBtn = document.getElementById('rechargeBtn');
+      const resetMeterBtn = document.getElementById('resetMeterBtn');
+      const meterFill = document.getElementById('meterFill');
+      const meterTrack = document.getElementById('meterTrack');
+      const confidencePctEl = document.getElementById('confidencePct');
+      const confidenceMsgEl = document.getElementById('confidenceMsg');
+      const meterMoodEl = document.getElementById('meterMood');
+      const moodIconEl = document.getElementById('moodIcon');
+      const moodLabelEl = document.getElementById('moodLabel');
+      const meterPopups = document.getElementById('meterPopups');
+
+      // Lucky Charm Elements
+      const claimCharmBtn = document.getElementById('claimCharmBtn');
+      const charmRevealWrap = document.getElementById('charmRevealWrap');
+      const charmCard = document.getElementById('charmCard');
+      const teddyHero = document.getElementById('teddyHero');
+      const teddySpeech = document.getElementById('teddySpeech');
+
+      const confettiCanvas = document.getElementById('confettiCanvas');
+      const ctx = confettiCanvas.getContext('2d');
+
+      let envelopeOpened = false;
+      let confidence = 0;
+      let displayedPct = 0;
+      let pctAnimId = null;
+      let charmClaimed = false;
+
+      const ICONS = ['#icon-clover', '#icon-star', '#icon-heart', '#icon-sparkle'];
+
+      function createSvgIcon(iconId, size) {
+        const ns = 'http://www.w3.org/2000/svg';
+        const svg = document.createElementNS(ns, 'svg');
+        svg.setAttribute('viewBox', '0 0 100 100');
+        svg.setAttribute('width', String(size));
+        svg.setAttribute('height', String(size));
+        const use = document.createElementNS(ns, 'use');
+        use.setAttribute('href', iconId);
+        svg.appendChild(use);
+        return svg;
+      }
+
+      /* ----------------------------------------
+         Ambient Sky & Closing Gentle Floaters
+         ---------------------------------------- */
+      function populateAmbientSky() {
+        ambientSky.innerHTML = '';
+        const count = window.innerWidth < 600 ? 12 : 18;
+        for (let i = 0; i < count; i++) {
+          const wrap = document.createElement('div');
+          wrap.className = 'ambient-item';
+          const iconId = ICONS[i % ICONS.length];
+          const size = 18 + (i % 4) * 5;
+          wrap.appendChild(createSvgIcon(iconId, size));
+          wrap.style.left = `${(i * 100 / count) + (Math.random() * 4 - 2)}%`;
+          wrap.style.setProperty('--dur', `${12 + (i % 6) * 2.5}s`);
+          wrap.style.setProperty('--delay', `${-(i * 1.4)}s`);
+          wrap.style.setProperty('--sway', `${(i % 2 === 0 ? 1 : -1) * (16 + (i % 3) * 10)}px`);
+          wrap.style.setProperty('--max-op', (0.35 + (i % 3) * 0.12).toFixed(2));
+          ambientSky.appendChild(wrap);
+        }
+      }
+
+      function populateClosingFloaters() {
+        closingFloaters.innerHTML = '';
+        const sequence = ['#icon-heart', '#icon-clover', '#icon-star', '#icon-sparkle', '#icon-clover', '#icon-heart', '#icon-star', '#icon-clover', '#icon-heart'];
+        sequence.forEach((iconId, idx) => {
+          const item = document.createElement('div');
+          item.className = 'closing-floater';
+          item.appendChild(createSvgIcon(iconId, 24 + (idx % 3) * 5));
+          item.style.left = `${8 + idx * 10.2}%`;
+          item.style.setProperty('--fdur', `${4.2 + (idx % 4) * 0.7}s`);
+          item.style.setProperty('--fdelay', `${idx * 0.55}s`);
+          item.style.setProperty('--fsway', `${(idx % 2 === 0 ? 1 : -1) * (8 + (idx % 3) * 5)}px`);
+          closingFloaters.appendChild(item);
+        });
+      }
+
+      populateAmbientSky();
+      populateClosingFloaters();
+
+      /* ----------------------------------------
+         SVG Particle Burst Helper
+         ---------------------------------------- */
+      function spawnBurst(originX, originY, count = 18, spread = 160) {
+        for (let i = 0; i < count; i++) {
+          const p = document.createElement('div');
+          p.className = 'burst-particle';
+          const iconId = ICONS[i % ICONS.length];
+          const size = 18 + Math.random() * 18;
+          p.appendChild(createSvgIcon(iconId, size));
+
+          const angle = -Math.PI / 2 + (Math.random() - 0.5) * Math.PI * 1.45;
+          const dist = spread * (0.45 + Math.random() * 0.85);
+          const tx = Math.cos(angle) * dist;
+          const ty = Math.sin(angle) * dist - 20;
+
+          p.style.left = `${originX}px`;
+          p.style.top = `${originY}px`;
+          p.style.setProperty('--tx', `${tx.toFixed(1)}px`);
+          p.style.setProperty('--ty', `${ty.toFixed(1)}px`);
+          p.style.setProperty('--rot', `${(Math.random() * 440 - 220).toFixed(0)}deg`);
+          p.style.setProperty('--sc', (0.75 + Math.random() * 0.6).toFixed(2));
+          p.style.setProperty('--dur', `${0.95 + Math.random() * 0.65}s`);
+
+          burstLayer.appendChild(p);
+          setTimeout(() => p.remove(), 1700);
+        }
+      }
+
+      function burstFromElement(el, count = 14, spread = 130) {
+        const rect = el.getBoundingClientRect();
+        spawnBurst(rect.left + rect.width / 2, rect.top + rect.height / 2, count, spread);
+      }
+
+      /* ----------------------------------------
+         Canvas Confetti System (100% Celebration)
+         ---------------------------------------- */
+      let confettiPieces = [];
+      let confettiActive = false;
+
+      function resizeCanvas() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        confettiCanvas.width = window.innerWidth * dpr;
+        confettiCanvas.height = window.innerHeight * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      window.addEventListener('resize', resizeCanvas);
+      resizeCanvas();
+
+      function launchConfetti() {
+        const colors = ['#B392EC', '#F69EB9', '#67CB8A', '#FFE082', '#D8C4FB', '#FFC8DD', '#9EE4B5'];
+        const w = window.innerWidth;
+        const h = window.innerHeight;
+        const total = w < 600 ? 95 : 145;
+
+        for (let i = 0; i < total; i++) {
+          const fromLeft = i % 2 === 0;
+          const startX = fromLeft ? w * (0.1 + Math.random() * 0.25) : w * (0.65 + Math.random() * 0.25);
+          const startY = h * (0.55 + Math.random() * 0.2);
+          const angle = fromLeft
+            ? -Math.PI * (0.28 + Math.random() * 0.22)
+            : -Math.PI * (0.5 + Math.random() * 0.22);
+          const speed = 9 + Math.random() * 9;
+
+          confettiPieces.push({
+            x: startX,
+            y: startY,
+            vx: Math.cos(angle) * speed + (Math.random() - 0.5) * 3,
+            vy: Math.sin(angle) * speed - Math.random() * 3,
+            size: 6 + Math.random() * 6,
+            color: colors[i % colors.length],
+            shape: i % 5 === 0 ? 'circle' : i % 7 === 0 ? 'star' : 'rect',
+            rot: Math.random() * Math.PI * 2,
+            vRot: (Math.random() - 0.5) * 0.24,
+            wobble: Math.random() * 10,
+            alpha: 1
+          });
+        }
+
+        if (!confettiActive) {
+          confettiActive = true;
+          requestAnimationFrame(tickConfetti);
+        }
+      }
+
+      function tickConfetti() {
+        ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+        confettiPieces = confettiPieces.filter((p) => p.y < window.innerHeight + 40 && p.alpha > 0.03);
+
+        for (const p of confettiPieces) {
+          p.x += p.vx + Math.sin(p.wobble) * 0.7;
+          p.y += p.vy;
+          p.vy += 0.28; // gravity
+          p.vx *= 0.99;
+          p.rot += p.vRot;
+          p.wobble += 0.08;
+          if (p.y > window.innerHeight * 0.78) {
+            p.alpha *= 0.96;
+          }
+
+          ctx.save();
+          ctx.globalAlpha = p.alpha;
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.rot);
+          ctx.fillStyle = p.color;
+
+          if (p.shape === 'circle') {
+            ctx.beginPath();
+            ctx.arc(0, 0, p.size * 0.55, 0, Math.PI * 2);
+            ctx.fill();
+          } else if (p.shape === 'star') {
+            ctx.beginPath();
+            for (let j = 0; j < 5; j++) {
+              const a = (j * Math.PI * 2) / 5 - Math.PI / 2;
+              const b = a + Math.PI / 5;
+              ctx.lineTo(Math.cos(a) * p.size * 0.8, Math.sin(a) * p.size * 0.8);
+              ctx.lineTo(Math.cos(b) * p.size * 0.36, Math.sin(b) * p.size * 0.36);
+            }
+            ctx.closePath();
+            ctx.fill();
+          } else {
+            ctx.fillRect(-p.size * 0.6, -p.size * 0.35, p.size * 1.2, p.size * 0.7);
+          }
+
+          ctx.restore();
+        }
+
+        if (confettiPieces.length > 0) {
+          requestAnimationFrame(tickConfetti);
+        } else {
+          confettiActive = false;
+          ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+        }
+      }
+
+      /* ----------------------------------------
+         Section 1 -> Section 2 Envelope Opening
+         ---------------------------------------- */
+      function openEnvelope() {
+        if (envelopeOpened) return;
+        envelopeOpened = true;
+        try { navigator.vibrate?.(18); } catch (_) {}
+
+        envelopeArena.classList.add('is-opening');
+        openEnvelopeBtn.disabled = true;
+
+        setTimeout(() => {
+          burstFromElement(envelopeArena, 28, 220);
+        }, 280);
+
+        setTimeout(() => {
+          burstFromElement(envelopeArena, 16, 170);
+        }, 620);
+
+        setTimeout(() => {
+          stageEnvelope.classList.add('is-exiting');
+        }, 1250);
+
+        setTimeout(() => {
+          stageEnvelope.hidden = true;
+          mainJourney.hidden = false;
+          window.scrollTo({ top: 0, behavior: 'auto' });
+
+          requestAnimationFrame(() => {
+            mainJourney.classList.add('is-visible');
+            document.getElementById('sectionLuck').classList.add('in-view');
+            observeSections();
+            revealVisibleSections();
+          });
+        }, 1780);
+      }
+
+      function replayIntro() {
+        envelopeOpened = false;
+        openEnvelopeBtn.disabled = false;
+        envelopeArena.classList.remove('is-opening');
+        stageEnvelope.classList.remove('is-exiting');
+        mainJourney.classList.remove('is-visible');
+
+        setTimeout(() => {
+          mainJourney.hidden = true;
+          stageEnvelope.hidden = false;
+          revealBlocks.forEach((b) => b.classList.remove('in-view'));
+          window.scrollTo({ top: 0, behavior: 'auto' });
+        }, 260);
+      }
+
+      envelopeArena.addEventListener('click', openEnvelope);
+      envelopeArena.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openEnvelope();
+        }
+      });
+      openEnvelopeBtn.addEventListener('click', openEnvelope);
+      replayIntroBtn.addEventListener('click', replayIntro);
+      footerReplayBtn.addEventListener('click', replayIntro);
+
+      /* ----------------------------------------
+         Scroll Reveal (IntersectionObserver + Safe Fallback)
+         ---------------------------------------- */
+      let sectionObserver = null;
+
+      function revealVisibleSections() {
+        const vh = window.innerHeight || 800;
+        revealBlocks.forEach((block) => {
+          const rect = block.getBoundingClientRect();
+          if (rect.top < vh * 0.92) {
+            block.classList.add('in-view');
+          }
+        });
+      }
+
+      function observeSections() {
+        if (sectionObserver) sectionObserver.disconnect();
+        if (!('IntersectionObserver' in window)) {
+          revealBlocks.forEach((b) => b.classList.add('in-view'));
+          return;
+        }
+        sectionObserver = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('in-view');
+                sectionObserver.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.14 }
+        );
+        revealBlocks.forEach((b) => sectionObserver.observe(b));
+      }
+
+      window.addEventListener('scroll', () => {
+        if (!mainJourney.hidden) revealVisibleSections();
+      }, { passive: true });
+
+      /* ----------------------------------------
+         Section 2 Interactive Sticky Notes & Clover
+         ---------------------------------------- */
+      stickyNotes.forEach((note) => {
+        const triggerBoing = () => {
+          note.classList.remove('is-boing');
+          void note.offsetWidth;
+          note.classList.add('is-boing');
+          burstFromElement(note, 8, 85);
+          try { navigator.vibrate?.(10); } catch (_) {}
+        };
+        note.addEventListener('click', triggerBoing);
+        note.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            triggerBoing();
+          }
+        });
+      });
+
+      heroCloverBtn.addEventListener('click', () => {
+        burstFromElement(heroCloverBtn, 16, 130);
+      });
+
+      /* ----------------------------------------
+         Section 3 Confidence Booster
+         ---------------------------------------- */
+      const confidenceLevels = {
+        0: {
+          icon: '🌱',
+          mood: 'Warming up',
+          msg: 'Start at 0% — tap below to charge up your confidence! ✨'
+        },
+        20: {
+          icon: '🌼',
+          mood: 'Sparking up!',
+          msg: 'Nice start! You already prepared more than you realize 🌱'
+        },
+        40: {
+          icon: '⭐',
+          mood: 'Getting brighter!',
+          msg: 'Look at that energy rising! Keep going, you’ve got a great mind ⭐'
+        },
+        60: {
+          icon: '💜',
+          mood: 'Strong & steady!',
+          msg: 'Over halfway there! Calm breath, clear thoughts, steady focus 💜'
+        },
+        80: {
+          icon: '🍀',
+          mood: 'Super lucky!',
+          msg: 'Almost maxed out! One final tap for full exam-day power! 🍀'
+        },
+        100: {
+          icon: '😎',
+          mood: 'Fully Charged!',
+          msg: "Confidence fully charged! You're ready to ace that exam!! 😎"
+        }
+      };
+
+      function animatePctCounter(targetPct) {
+        if (pctAnimId) cancelAnimationFrame(pctAnimId);
+        const startPct = displayedPct;
+        const startTime = performance.now();
+        const duration = 420;
+
+        function step(now) {
+          const progress = Math.min((now - startTime) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          displayedPct = Math.round(startPct + (targetPct - startPct) * eased);
+          confidencePctEl.textContent = `${displayedPct}%`;
+          if (progress < 1) {
+            pctAnimId = requestAnimationFrame(step);
+          } else {
+            displayedPct = targetPct;
+            confidencePctEl.textContent = `${targetPct}%`;
+          }
+        }
+        pctAnimId = requestAnimationFrame(step);
+      }
+
+      function spawnMeterPopup(pct) {
+        const badge = document.createElement('span');
+        badge.className = 'meter-plus';
+        badge.textContent = '+20% 🍀';
+        badge.style.left = `${Math.min(Math.max(pct, 12), 92)}%`;
+        meterPopups.appendChild(badge);
+        setTimeout(() => badge.remove(), 1000);
+      }
+
+      function updateConfidenceUI(stepReached) {
+        const data = confidenceLevels[stepReached];
+        meterFill.style.width = `${stepReached}%`;
+        meterTrack.setAttribute('aria-valuenow', String(stepReached));
+        animatePctCounter(stepReached);
+
+        moodIconEl.textContent = data.icon;
+        moodLabelEl.textContent = data.mood;
+        meterMoodEl.classList.remove('is-popping');
+        void meterMoodEl.offsetWidth;
+        meterMoodEl.classList.add('is-popping');
+
+        confidenceMsgEl.textContent = data.msg;
+        confidenceMsgEl.classList.remove('msg-pop');
+        void confidenceMsgEl.offsetWidth;
+        confidenceMsgEl.classList.add('msg-pop');
+
+        if (stepReached === 100) {
+          meterTrack.classList.add('is-maxed');
+          confidencePctEl.classList.add('is-max');
+          confidenceMsgEl.classList.add('is-maxed');
+          rechargeBtn.querySelector('span').textContent = 'Celebrate again! 🎉';
+          resetMeterBtn.hidden = false;
+        } else {
+          meterTrack.classList.remove('is-maxed');
+          confidencePctEl.classList.remove('is-max');
+          confidenceMsgEl.classList.remove('is-maxed');
+          rechargeBtn.querySelector('span').textContent = 'Recharge my confidence';
+          resetMeterBtn.hidden = stepReached === 0;
+        }
+      }
+
+      rechargeBtn.addEventListener('click', () => {
+        try { navigator.vibrate?.(15); } catch (_) {}
+        if (confidence < 100) {
+          confidence = Math.min(100, confidence + 20);
+          updateConfidenceUI(confidence);
+          spawnMeterPopup(confidence);
+          burstFromElement(rechargeBtn, 12, 115);
+
+          if (confidence === 100) {
+            setTimeout(launchConfetti, 120);
+            try { navigator.vibrate?.([20, 40, 30]); } catch (_) {}
+          }
+        } else {
+          launchConfetti();
+          burstFromElement(rechargeBtn, 16, 140);
+        }
+      });
+
+      resetMeterBtn.addEventListener('click', () => {
+        confidence = 0;
+        updateConfidenceUI(0);
+      });
+
+      /* ----------------------------------------
+         Section 4 Lucky Charm & Teddy Interactions
+         ---------------------------------------- */
+      const bearMessages = [
+        'I brought extra luck for Shriti! 🍀',
+        'Sending a big cozy lucky hug! 🧸',
+        'Four-leaf clover power activated! ✨',
+        'You are going to do great, Shriti! 💜'
+      ];
+      let bearMsgIdx = 0;
+
+      function cheerTeddy() {
+        teddyHero.classList.remove('is-cheering');
+        void teddyHero.offsetWidth;
+        teddyHero.classList.add('is-cheering');
+        bearMsgIdx = (bearMsgIdx + 1) % bearMessages.length;
+        teddySpeech.textContent = bearMessages[bearMsgIdx];
+        burstFromElement(teddyHero, 14, 130);
+      }
+
+      teddyHero.addEventListener('click', cheerTeddy);
+      teddyHero.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          cheerTeddy();
+        }
+      });
+
+      claimCharmBtn.addEventListener('click', () => {
+        try { navigator.vibrate?.(18); } catch (_) {}
+        cheerTeddy();
+        teddySpeech.textContent = "Yay! Your lucky charm is ready! 🍀";
+
+        if (!charmClaimed) {
+          charmClaimed = true;
+          charmRevealWrap.hidden = false;
+          requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+              charmRevealWrap.classList.add('is-revealed');
+            });
+          });
+          claimCharmBtn.querySelector('span').textContent = 'Lucky charm claimed! ✨';
+          setTimeout(() => {
+            burstFromElement(charmCard, 22, 165);
+            charmRevealWrap.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }, 260);
+        } else {
+          burstFromElement(charmCard, 18, 145);
+        }
+      });
+
+      function sparkleCard() {
+        burstFromElement(charmCard, 16, 140);
+      }
+      charmCard.addEventListener('click', sparkleCard);
+      charmCard.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          sparkleCard();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
